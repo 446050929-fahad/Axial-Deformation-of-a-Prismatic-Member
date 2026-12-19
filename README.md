@@ -1,1 +1,0 @@
-# Axial-Deformation-of-a-Prismatic-Member
